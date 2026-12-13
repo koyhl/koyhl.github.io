@@ -65,8 +65,8 @@
 
           <h2 id="store">Ads and purchases</h2>
           <p><strong>Online ads are off for all players.</strong> This version includes Unity LevelPlay, but the game does not start the service to request ads. You can view tips stored on your device to earn rewards.</p>
-          <p>At startup, Slimix may connect to Google Play through Unity IAP to check product availability and restore previous purchases where available. If the store offers Remove Ads, Google Play handles payment. The game uses the product ID, order status and transaction details to confirm your entitlement. The studio does not receive your full card number.</p>
-          <p>During a purchase, Unity IAP may process the product, price, order details, installation and session IDs, device model, operating system, language and country inferred from the IP address to process the order, prevent duplicate records and report revenue.</p>
+          <p>When Slimix starts or resumes, it connects to Google Play Billing to check available prices, eligible offers and previous purchases. Google Play handles payment for Remove Ads. This one-time purchase skips automatic breaks between levels and disables banner ads. Optional rewards remain available.</p>
+          <p>Slimix uses Unity IAP on your device to verify the signature on your Google Play receipt. The game checks the product, app, payment status and purchase token, saves your entitlement locally and sends the token to Google Play to acknowledge a new purchase. KoyHL Studio does not receive your full card number.</p>
 
           <h2 id="services">Technical data and sharing</h2>
           <p>Google Play Games automatically collects usage and diagnostic data to improve its stability and features. Google processes your gamer name and avatar when you create or update a Play Games profile.</p>
