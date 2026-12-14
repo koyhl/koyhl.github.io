@@ -40,7 +40,7 @@
         <div>
           <p class="eyebrow">Slimix</p>
           <h1>Privacy policy</h1>
-          <p class="date">Effective December 13, 2026</p>
+          <p class="date">Effective December 14, 2026</p>
         </div>
       </div>
       <nav class="wrap doc-tabs" aria-label="Slimix documents">
@@ -55,18 +55,20 @@
 
           <h2 id="local">Playing on your device</h2>
           <p>KoyHL Studio makes Slimix for Android. You can play the puzzles without creating a studio account. Slimix has no chat or public photo sharing.</p>
-          <p>To let you continue playing, Slimix saves completed levels, stars, high scores, lives and refill times, coins, discovered recipes and daily rewards on your device. It also remembers sound, vibration and avatar preferences, ad settings and unlocked benefits.</p>
+          <p>To let you continue playing, Slimix saves completed levels, stars, high scores, lives and refill times, coins, discovered recipes, daily rewards and weekly challenge progress on your device. It also remembers language, sound, vibration and avatar preferences, ad settings and unlocked benefits.</p>
+          <p><strong>Photo puzzles.</strong> In versions with this optional mode, you choose one local image using the Android file picker. Slimix crops and reduces it to a small puzzle on your device. Slimix does not keep a copy of the image, upload it, sync the puzzle or add it to your gallery. The puzzle is discarded when you leave this mode.</p>
           <p>After syncing, the save may include your game-specific player ID to keep progress from different accounts separate. Slimix may keep a local backup from before the last merge.</p>
 
           <h2 id="google">Google profile and cloud saves</h2>
           <p><strong>When the game starts,</strong> Slimix automatically tries to sign in to Google Play Games. Depending on your Google settings, this may happen without a prompt. If the connection fails, you can still play locally and retry from your profile.</p>
           <p><strong>Once signed in,</strong> Google may provide a player ID, display name and avatar. Slimix uses them to identify and display your profile. It submits achievements and your combined high score to Play Games. Others may see your name, avatar and score depending on Google’s visibility settings. Picking a slime avatar in the game does not disconnect Google.</p>
-          <p><strong>To continue on another device,</strong> Slimix automatically syncs progress, lives, coins, shop state, daily rewards, recipes and save time through Saved Games in the app data area of Google Drive. This cloud save excludes device preferences, ad counters, ad choices and purchase entitlements. KoyHL Studio does not keep this progress on its own server.</p>
+          <p>When you connect to Play Games, Slimix syncs your progress, lives, coins, shop history, daily rewards, weekly challenges, recipes and last save time through Saved Games in the app data area of Google Drive. For coin purchases, the save includes the product ID and a one-way hash of the purchase token. Slimix uses this record to recognize purchases already credited to your wallet when it combines saves. Your full receipt, original purchase token, Remove Ads entitlement, device preferences, ad counters and ad choices stay out of this cloud save. KoyHL Studio does not keep this progress on its own server.</p>
 
           <h2 id="store">Ads and purchases</h2>
           <p><strong>Online ads are off for all players.</strong> This version includes Unity LevelPlay, but the game does not start the service to request ads. You can view tips stored on your device to earn rewards.</p>
-          <p>When Slimix starts or resumes, it connects to Google Play Billing to check available prices, eligible offers and previous purchases. Google Play handles payment for Remove Ads. This one-time purchase skips automatic breaks between levels and disables banner ads. Optional rewards remain available.</p>
-          <p>Slimix uses Unity IAP on your device to verify the signature on your Google Play receipt. The game checks the product, app, payment status and purchase token, saves your entitlement locally and sends the token to Google Play to acknowledge a new purchase. KoyHL Studio does not receive your full card number.</p>
+          <p>When Slimix starts or resumes, it connects to Google Play Billing to check prices, offers and previous purchases. Google Play processes payments. Depending on your version and region, the shop may offer Remove Ads, a one-time starter pack and repeatable coin packs. Remove Ads skips automatic breaks between levels and disables gallery banner ads. Optional rewards remain available.</p>
+          <p>Slimix uses Unity IAP on your device to verify the signature on the Google Play receipt. It checks the app, product, payment status and purchase token. After saving the benefit, Slimix sends the token to Google Play to confirm delivery. For repeatable coin packs, this also lets you buy the same pack again. KoyHL Studio does not receive your full card number.</p>
+          <p>You can restore Remove Ads with the Google Play account that bought it. Restoring purchases does not refill your coin balance. If you clear the game data before syncing, you may lose coins stored only on that device.</p>
 
           <h2 id="services">Technical data and sharing</h2>
           <p>Google Play Games automatically collects usage and diagnostic data to improve its stability and features. Google processes your gamer name and avatar when you create or update a Play Games profile.</p>
