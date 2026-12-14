@@ -262,6 +262,7 @@ h2 {
   box-shadow: inset 0 0 0 1.5px var(--line);
   transition: color 120ms, box-shadow 120ms;
 }
+button.store:disabled { border: 0; opacity: 1; cursor: default; }
 .store svg { width: 20px; height: 20px; flex: none; fill: var(--text); }
 a.store { color: var(--text); }
 a.store:hover { box-shadow: inset 0 0 0 1.5px var(--violet); }
