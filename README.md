@@ -4,6 +4,7 @@ Public pages for koyhl apps, served by GitHub Pages at https://koyhl.github.io.
 
 - `/privacy/blockpuzzle/`: Block Puzzle privacy policy
 - `/privacy/slimix/`: Slimix privacy policy
+- `/privacy/lunakeep/`: Lunakeep privacy policy
 - `/terms/slimix/`: Slimix terms of service
 - `/terms/blockpuzzle/`: Block Puzzle terms of service (linked from Play Console as the trader's terms)
 
